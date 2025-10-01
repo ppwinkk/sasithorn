@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle, #fbef4a 0%, #d1f59e 50%);
+  background-size: cover;
+  overflow: hidden;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+h1 {
+  font-family: "Comic Sans MS", sans-serif;
+  font-size: 10rem;
+  color: white;
+  -webkit-text-stroke: 5px black;
+  text-shadow: 
+    8px 8px 0 #ffcc00,
+    -2px -2px 0 #ffcc00,
+    2px -2px 0 #ffcc00,
+    -2px 2px 0 #ffcc00,
+    2px 2px 0 #ffcc00;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
